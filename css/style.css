@@ -1,0 +1,24 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+  }
+  
+  .card {
+    border-radius: 12px;
+  }
+  
+  button {
+    border-radius: 8px !important;
+  }
+  
+  table {
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  
+  input:focus {
+    box-shadow: 0 0 5px rgba(0,123,255,0.5);
+    border-color: #0d6efd;
+  }
+  .fw-bold{
+    color: blue;
+  }
